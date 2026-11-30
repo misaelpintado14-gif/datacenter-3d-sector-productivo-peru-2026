@@ -22,6 +22,8 @@
 
 * **Denominación del Proyecto:** «Diseño Interactivo 3D para la Gestión Eficiente en Espacios de Servidores para Empresas del Sector Productivo, Perú 2026»
 * **Programa de Estudios:** Arquitectura de Plataformas y Servicios de Tecnologías de la Información (APSTI VI - 2026)
+* **Línea de investigación:** Infraestructura, Redes y Conectividad
+* **Sub línea de investigación:** Configuración de servicios de red.
 * **Docente Asesor:** **Dr. Javier Eduardo Jaramillo Atoche**
 * **Líder de Proyecto & Desarrollador Principal:** **Gerson Misael Pintado Huamán** (Grupo 01)
 * **Enfoque de Negocio:** Optimización operativa, reducción de PUE energético, simulación de contingencias en tiempo real y gemelo digital interactivo para la industria pesquera, agroindustrial y minera del Perú.
